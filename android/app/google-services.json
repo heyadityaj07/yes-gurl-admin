@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "192336393032",
+    "project_id": "yes-gurl-app",
+    "storage_bucket": "yes-gurl-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192336393032:android:0b43c8371b51f27e8f797d",
+        "android_client_info": {
+          "package_name": "com.mycompany.yesgurladmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxiJy5_QtAHEVCYwzupV3dLHfFkrsouFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192336393032:android:36aad85eb41a10828f797d",
+        "android_client_info": {
+          "package_name": "com.mycompany.yesgurlapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxiJy5_QtAHEVCYwzupV3dLHfFkrsouFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
